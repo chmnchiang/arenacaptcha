@@ -787,10 +787,6 @@ input:focus-visible,
   color: var(--on-dark);
 }
 
-.inspector__grid dd {
-  color: var(--on-dark);
-}
-
 .inspector__answer--hidden {
   filter: blur(4px);
   user-select: none;
